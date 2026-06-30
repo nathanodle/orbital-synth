@@ -1,0 +1,16 @@
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# logs / runtime
+*.log
+srv.log
+
+# python (the throwaway static server)
+__pycache__/
+*.pyc
+.venv/
+venv/
